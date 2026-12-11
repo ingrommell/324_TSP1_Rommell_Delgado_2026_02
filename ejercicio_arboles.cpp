@@ -39,7 +39,7 @@ int Grado(Nodo* raiz, int numeroBuscado) {
         return -1;
     }
 
-//cuando se usa return -1 significa que no lo encontro.
+//cuando se usa return -1 significa que no lo encontro, yqa que no entendia la sintaxys de un return -1
 
     if (numeroBuscado == raiz->dato) {
         int cantidadHijos = 0;
@@ -68,7 +68,7 @@ int main() {
     int numeroUsuario = 0;
     int gradoObtenido = 0;
 
-    // Se insertaron los valores de la Figura 2
+    // Se insertaron los valores de la Figura 2 del tsp 
     int valoresEjemplo[] = {18, 11, 23, 7, 15, 13, 20, 25};
     int totalValores = 8;
 
